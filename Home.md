@@ -1,1 +1,2 @@
-Welcome to the programmingL1 wiki!
+I'm making a rags to riches tycoon. the player will choose their username and difficulty.
+if the player chooses easy the time will progress at three days per second. if the player chooses medium the time will progress by two days per second. if the player chooses hard time will progress by one day per second
