@@ -1,1 +1,2 @@
-im making a flappy bird remake with my own avatar
+im making a space invader type of game
+
